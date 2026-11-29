@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T10:41:34.240Z",
+  "checkedAt": "2026-11-29T18:53:08.887Z",
   "overall": "all services are answering",
   "allUp": true,
   "services": {
@@ -8,7 +8,7 @@
       "url": "https://flo.now/",
       "up": true,
       "status": 200,
-      "ms": 518,
+      "ms": 1224,
       "uptimeDay": 100,
       "uptimeRange": 94.8,
       "history": [
@@ -1641,6 +1641,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 518
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 1224
         }
       ]
     },
@@ -1649,7 +1654,7 @@
       "url": "https://app.flo.now/api/health",
       "up": true,
       "status": 200,
-      "ms": 937,
+      "ms": 901,
       "uptimeDay": 100,
       "uptimeRange": 99.4,
       "history": [
@@ -3282,6 +3287,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 937
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 901
         }
       ]
     },
@@ -3290,7 +3300,7 @@
       "url": "https://inbox.flo.now/api/health",
       "up": true,
       "status": 200,
-      "ms": 985,
+      "ms": 963,
       "uptimeDay": 100,
       "uptimeRange": 99.1,
       "history": [
@@ -4923,6 +4933,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 985
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 963
         }
       ]
     },
@@ -4931,7 +4946,7 @@
       "url": "https://cloud.flo.now/api/health",
       "up": true,
       "status": 200,
-      "ms": 840,
+      "ms": 999,
       "uptimeDay": 100,
       "uptimeRange": 99.1,
       "history": [
@@ -6564,6 +6579,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 840
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 999
         }
       ]
     },
@@ -6572,7 +6592,7 @@
       "url": "https://calendar.flo.now/api/health",
       "up": true,
       "status": 200,
-      "ms": 960,
+      "ms": 900,
       "uptimeDay": 100,
       "uptimeRange": 99.1,
       "history": [
@@ -8205,6 +8225,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 960
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 900
         }
       ]
     },
@@ -8213,7 +8238,7 @@
       "url": "https://live.flo.now/api/health",
       "up": true,
       "status": 200,
-      "ms": 697,
+      "ms": 649,
       "uptimeDay": 100,
       "uptimeRange": 99.1,
       "history": [
@@ -9846,6 +9871,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 697
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 649
         }
       ]
     },
@@ -9854,7 +9884,7 @@
       "url": "https://book.flo.now/api/health",
       "up": true,
       "status": 200,
-      "ms": 1533,
+      "ms": 1429,
       "uptimeDay": 100,
       "uptimeRange": 99.1,
       "history": [
@@ -11487,6 +11517,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 1533
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 1429
         }
       ]
     },
@@ -11495,7 +11530,7 @@
       "url": "https://console.flo.now/api/health",
       "up": true,
       "status": 200,
-      "ms": 964,
+      "ms": 734,
       "uptimeDay": 100,
       "uptimeRange": 99.1,
       "history": [
@@ -13128,6 +13163,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 964
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 734
         }
       ]
     },
@@ -13136,7 +13176,7 @@
       "url": "https://developers.flo.now/api/health",
       "up": true,
       "status": 200,
-      "ms": 864,
+      "ms": 595,
       "uptimeDay": 100,
       "uptimeRange": 99.1,
       "history": [
@@ -14769,6 +14809,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 864
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 595
         }
       ]
     },
@@ -14777,7 +14822,7 @@
       "url": "https://worker.flo.now/health",
       "up": true,
       "status": 200,
-      "ms": 1081,
+      "ms": 1850,
       "uptimeDay": 100,
       "uptimeRange": 99.1,
       "history": [
@@ -16410,6 +16455,11 @@
           "at": "2026-11-29T10:41:34.240Z",
           "up": true,
           "ms": 1081
+        },
+        {
+          "at": "2026-11-29T18:53:08.887Z",
+          "up": true,
+          "ms": 1850
         }
       ]
     }
